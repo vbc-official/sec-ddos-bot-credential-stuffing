@@ -1,0 +1,17 @@
+{
+  "name": "sec-ddos-bot-credential-stuffing",
+  "displayName": "Mitigating Credential Stuffing, Account Takeover, and L7 DDoS (Phòng chống Credential Stuffing, chiếm tài khoản và L7 DDoS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-ddos-bot-credential-stuffing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mitigating Credential Stuffing, Account Takeover, and L7 DDoS | Phòng chống Credential Stuffing, chiếm tài khoản và L7 DDoS - Thiết kế hệ thống phòng vệ đa tầng chống dò mật khẩu tự",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-ddos-bot-credential-stuffing (Phòng chống Credential Stuffing, chiếm tài khoản và L7 DDoS) to my current task",
+    "Validate inputs and checklist for sec-ddos-bot-credential-stuffing"
+  ]
+}
